@@ -1,0 +1,44 @@
+/*=========================================
+                FOOTER
+=========================================*/
+
+.footer{
+
+    background:#1F2937;
+    color:#fff;
+    padding:40px 0 20px;
+    margin-top:60px;
+
+}
+
+.footer-content{
+
+    text-align:center;
+
+}
+
+.footer-logo{
+
+    font-size:34px;
+    font-weight:700;
+    color:#FC8019;
+    margin-bottom:12px;
+
+}
+
+.footer-tagline{
+
+    color:#D1D5DB;
+    font-size:18px;
+    margin-bottom:20px;
+
+}
+
+.footer-copy{
+
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:20px;
+    color:#9CA3AF;
+    font-size:15px;
+
+}

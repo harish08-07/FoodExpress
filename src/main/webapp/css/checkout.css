@@ -1,0 +1,67 @@
+/*=========================================
+            CHECKOUT
+==========================================*/
+
+.checkout-container{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:35px;
+
+}
+
+.checkout-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.checkout-summary{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    position:sticky;
+
+    top:100px;
+
+}
+
+.checkout-summary h2{
+
+    margin-bottom:20px;
+
+}
+
+.checkout-summary hr{
+
+    margin:15px 0;
+
+    border:none;
+
+    border-top:1px solid var(--border);
+
+}
+
+.checkout-total{
+
+    font-size:26px;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+}

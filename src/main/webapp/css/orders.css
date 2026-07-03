@@ -1,0 +1,9 @@
+
+.order-card{background:#fff;border-radius:18px;padding:24px;margin-bottom:28px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.order-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.status{background:#16a34a;color:#fff;padding:8px 14px;border-radius:20px;font-weight:600}
+.order-table{width:100%;border-collapse:collapse;margin-top:18px}
+.order-table th{background:#fc8019;color:#fff;padding:12px}
+.order-table td{padding:12px;border-bottom:1px solid #eee}
+.order-total{text-align:right;font-size:20px;font-weight:700;color:#fc8019;margin-top:18px}
+.empty-order{background:#fff;border-radius:18px;padding:60px;text-align:center}

@@ -1,0 +1,189 @@
+/* ==========================================
+   FoodExpress - base.css
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    height:100%;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f6fa;
+    color:#2d3436;
+    line-height:1.6;
+
+    display:flex;
+    flex-direction:column;
+
+    padding-top:80px;
+}
+
+main{
+
+}
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section{
+    padding:50px 0;
+    flex:1;
+}
+
+.section-title{
+    font-size:42px;
+    font-weight:700;
+    text-align:center;
+    color:#1f2937;
+    margin-bottom:10px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#666;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.grid{
+    display:grid;
+    gap:25px;
+}
+
+.flex{
+    display:flex;
+}
+
+.flex-between{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.text-center{
+    text-align:center;
+}
+
+.mt-1{margin-top:10px;}
+.mt-2{margin-top:20px;}
+.mt-3{margin-top:30px;}
+.mt-4{margin-top:40px;}
+
+.mb-1{margin-bottom:10px;}
+.mb-2{margin-bottom:20px;}
+.mb-3{margin-bottom:30px;}
+.mb-4{margin-bottom:40px;}
+
+.p-1{padding:10px;}
+.p-2{padding:20px;}
+.p-3{padding:30px;}
+
+.shadow{
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.rounded{
+    border-radius:18px;
+}
+
+.orange{
+    color:#fc8019;
+}
+
+.bg-orange{
+    background:#fc8019;
+}
+
+.white{
+    color:#fff;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ececec;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#fc8019;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#ff6d00;
+}
+
+@media(max-width:992px){
+
+.container{
+    width:94%;
+}
+
+.section-title{
+    font-size:34px;
+}
+
+.section-subtitle{
+    font-size:16px;
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+    padding-top:140px;
+}
+
+.section{
+    padding:35px 0;
+}
+
+.section-title{
+    font-size:28px;
+}
+
+}

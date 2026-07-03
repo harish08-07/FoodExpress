@@ -1,0 +1,137 @@
+/*=========================================
+            RESPONSIVE DESIGN
+=========================================*/
+
+/* Tablet */
+
+@media (max-width:992px){
+
+    .container{
+        width:90%;
+    }
+
+    .dashboard-grid,
+    .restaurant-grid,
+    .food-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .login-container{
+        flex-direction:column;
+    }
+
+    .left-panel,
+    .right-panel{
+        width:100%;
+        flex:1;
+    }
+
+    .left-panel{
+        padding:50px 40px;
+        text-align:center;
+    }
+
+    .banner{
+        max-width:450px;
+        margin:30px auto 0;
+        display:block;
+    }
+
+    .login-card{
+        width:100%;
+        max-width:450px;
+    }
+
+    .admin-table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width:768px){
+
+    .container{
+        width:95%;
+    }
+
+    .dashboard-grid,
+    .restaurant-grid,
+    .food-grid{
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-image img{
+        width:100%;
+        max-width:350px;
+    }
+
+    .left-panel{
+        padding:40px 25px;
+    }
+
+    .left-panel h2{
+        font-size:36px;
+    }
+
+    .logo{
+        font-size:36px;
+    }
+
+    .right-panel{
+        padding:25px;
+    }
+
+    .login-card{
+        padding:30px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width:480px){
+
+    .section-title{
+        font-size:28px;
+    }
+
+    .section-subtitle{
+        font-size:15px;
+    }
+
+    .login-card{
+        padding:25px;
+    }
+
+    .left-panel h2{
+        font-size:30px;
+    }
+
+    .food-title{
+        font-size:22px;
+    }
+
+    .food-price{
+        font-size:24px;
+    }
+
+}

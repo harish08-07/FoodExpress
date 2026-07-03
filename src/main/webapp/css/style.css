@@ -1,0 +1,16 @@
+@import url("base.css");
+@import url("navbar.css");
+@import url("buttons.css");
+@import url("cards.css");
+@import url("forms.css");
+@import url("footer.css");
+
+@import url("home.css");
+@import url("restaurants.css");
+@import url("cart.css");
+@import url("checkout.css");
+@import url("orders.css");
+@import url("tables.css");
+@import url("dashboard.css");
+@import url("foods.css");
+@import url("responsive.css");
